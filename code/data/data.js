@@ -105,8 +105,42 @@ export const experience = [
 // production forecasting) is described under Experience instead.
 // Projects with a `notebook` get their own page at /notebooks/[slug], rendered from
 // public/notebooks/<notebook> with the outputs from its last run. Add `repo` once the
-// notebook has a public GitHub repository.
+// notebook has a public GitHub repository. Optional overrides: `blurb` (Selected work card
+// text, defaults to `description`), `caption` (notebook caption before the data line) and
+// `metaDescription` (search and social description, defaults to `description`) and `next`
+// (slug of the next notebook to link to, defaults to the next one in this list).
 export const projects = [
+  {
+    title: 'Healthcare Claims Fraud: Red-Flag Analysis',
+    kind: 'Forensic analytics · Health',
+    description:
+      'I tested six red flags on 558,211 US Medicare claims from 5,410 providers, the way a medical aid’s forensic team would. For each test I measured how often the providers it catches are labelled fraud, against a 9.4% base rate. Duplicate claims, very long hospital stays and several claims for one patient on the same day all point clearly at fraud. Two were weak or no better than random. The biggest billers beat every single flag, so I judge each flag against that and combine the flags into a simple risk score.',
+    blurb: 'Six forensic red-flag tests on 558,211 medical claims, judged against a 9.4% fraud base rate.',
+    metaDescription:
+      'Forensic red-flag analysis of 558,211 US Medicare claims: which fraud tests point at fraud, which are noise, and how combining them ranks providers for investigation.',
+    result: 'Duplicate claims 7.5x the base rate · 3 red flags, 75% fraud',
+    tags: ['Python', 'pandas', 'Forensic analytics', 'Red-flag testing'],
+    caption: 'Shown with outputs from its last run.',
+    data: 'Healthcare Provider Fraud Detection Analysis (US Medicare claims, public on Kaggle, 5,410 providers)',
+    slug: 'healthcare-claims-fraud-red-flags',
+    notebook: 'healthcare-claims-fraud-red-flag-analysis.ipynb',
+  },
+  {
+    title: 'Healthcare Claims Fraud: Ranking Providers by Risk',
+    kind: 'Machine learning · Health',
+    description:
+      'A fraud team can’t check every provider, so I built models that rank them by risk and judged them on what investigators would actually find. XGBoost catches 72% of the fraud in the top 10% of its list, ahead of logistic regression and an Isolation Forest. But ranking providers by how much they were paid already catches 68%, and that small gap is the honest headline. I use SHAP to show why each provider is flagged, because investigators need reasons, not just scores.',
+    blurb: 'XGBoost and SHAP rank providers for investigation; 72% of fraud found in the top 10%.',
+    metaDescription:
+      'Ranking healthcare providers by fraud risk with XGBoost and SHAP, tested against a simple billing-volume rule on 5,410 US Medicare providers.',
+    result: '72% of fraud caught in the top 10% · 43 of the first 50 flagged are fraud',
+    tags: ['Python', 'XGBoost', 'SHAP', 'Isolation Forest'],
+    caption: 'Shown with outputs from its last run.',
+    data: 'Healthcare Provider Fraud Detection Analysis (US Medicare claims, public on Kaggle, 5,410 providers)',
+    slug: 'healthcare-claims-fraud-risk-model',
+    next: 'chronic-kidney-disease-prediction',
+    notebook: 'healthcare-claims-fraud-ranking-providers-by-risk.ipynb',
+  },
   {
     title: 'Shona Next-Word Prediction',
     kind: 'NLP · African languages',
