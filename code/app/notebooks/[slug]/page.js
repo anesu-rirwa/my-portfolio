@@ -17,12 +17,13 @@ export async function generateMetadata({ params }) {
   const project = notebooks.find((p) => p.slug === slug);
   if (!project) return {};
   const title = `${project.title} | ${site.name}`;
+  const description = project.metaDescription ?? project.description;
   return {
     title,
-    description: project.description,
+    description,
     alternates: { canonical: `/notebooks/${slug}` },
-    openGraph: { title, description: project.description, url: `${site.url}/notebooks/${slug}` },
-    twitter: { title, description: project.description },
+    openGraph: { title, description, url: `${site.url}/notebooks/${slug}` },
+    twitter: { title, description },
   };
 }
 
@@ -67,7 +68,7 @@ export default async function NotebookPage({ params }) {
   const index = notebooks.findIndex((p) => p.slug === slug);
   if (index === -1) notFound();
   const project = notebooks[index];
-  const next = notebooks[(index + 1) % notebooks.length];
+  const next = notebooks.find((p) => p.slug === project.next) ?? notebooks[(index + 1) % notebooks.length];
 
   const { cells } = await loadNotebook(project.notebook);
 
@@ -112,7 +113,7 @@ export default async function NotebookPage({ params }) {
           )}
         </div>
         <p className="mt-6 text-sm text-muted">
-          The full notebook, shown with the outputs from its last run.
+          {project.caption ?? 'The full notebook, shown with the outputs from its last run.'}
           {project.data && <> Data: {project.data}.</>}
         </p>
       </header>

@@ -22,7 +22,7 @@ function Card({ project }) {
       {project.result && <p className="mt-3 font-semibold text-accent">{project.result}</p>}
       {/* Notebook cards show a preview; the full write-up is on the notebook page. */}
       <div className="mt-3 flex-1">
-        <p className={`leading-relaxed text-muted ${project.slug ? 'line-clamp-5' : ''}`}>{project.description}</p>
+        <p className={`leading-relaxed text-muted ${project.slug ? 'line-clamp-5' : ''}`}>{project.blurb ?? project.description}</p>
       </div>
       <ul className="mt-6 flex flex-wrap gap-2" aria-label="Technologies">
         {project.tags.map((tag) => (
