@@ -43,9 +43,9 @@ export default function Hero() {
           </Reveal>
           <Reveal delay={0.08}>
             <h1 className="mt-6 text-balance font-display text-5xl font-bold leading-[1.02] tracking-tight sm:text-6xl lg:text-[4.25rem]">
-              Hi! I&rsquo;m Anesu.
+              Hi! I&rsquo;m Anesu,
               <br />
-              <span className="text-accent">AI &amp; Machine Learning</span> Engineer.
+              a <span className="text-accent">Data Scientist</span>.
             </h1>
           </Reveal>
           <Reveal delay={0.16}>
