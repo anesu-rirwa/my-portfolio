@@ -77,7 +77,7 @@ export const experience = [
     roles: [
       {
         title: 'Data Analyst & Software Engineer',
-        period: 'Jan 2025 — Jun 2025',
+        period: 'Sep 2024 — Jun 2025',
         points: [
           'Built the organisation’s website to improve donor visibility, engagement and transparency.',
           'Researched funding models and resource allocation to guide growth and financial planning.',
