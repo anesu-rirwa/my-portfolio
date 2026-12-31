@@ -24,7 +24,7 @@ export const socialLinks = [
 
 export const stats = [
   { value: '70%', label: 'less manual data preparation after automating mine tracking' },
-  { value: 'R² 0.82', label: 'production and cost forecasting model in use for planning' },
+  { value: '~2,000', label: 'daily records in the mine’s first structured dataset, built from paper and Word files' },
   { value: '3', label: 'subsidiaries run on one ERP I designed and built' },
   { value: '4+ yrs', label: 'shipping software, from websites to data platforms' },
 ];
@@ -36,10 +36,10 @@ export const experience = [
     about: 'Mining and infrastructure group, Harare',
     roles: [
       {
-        title: 'Data & AI Engineer and Technology Lead',
+        title: 'Data Scientist',
         period: 'Nov 2025 — Present',
         points: [
-          'Built a Python machine learning model forecasting production grade, tonnage and costs (R² = 0.82), now used for budgeting and planning.',
+          'Tested ridge regression, random forest and XGBoost to forecast gold per milling run; found a simple rule more reliable on the limited data, and set out what data to collect next.',
           'Own the technology stack and roadmap for the group and its three subsidiaries, from architecture through deployment and support.',
           'Designed and built MRIS, a full-stack ERP for group-wide mining and corporate operations, with AI-driven reporting that parses daily shift inputs and forecasts operational trends.',
           'Launched DealRoom, a marketplace connecting mineral claim holders with buyers and investors, with NDA-gated title details.',
@@ -50,7 +50,7 @@ export const experience = [
         title: 'Data Analyst',
         period: 'Jul 2025 — Oct 2025',
         points: [
-          'Digitised paper logbooks and Word documents into an interim Excel and Power BI tracking system.',
+          'Built the mine’s first structured dataset from paper logbooks and Word reports, tracked in Excel and Power BI.',
           'Automated tracking of explosives usage, production output and labour metrics, cutting manual data preparation by 70%.',
         ],
       },
