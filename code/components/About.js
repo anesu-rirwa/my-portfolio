@@ -8,10 +8,10 @@ export default function About() {
       <div className="grid gap-12 md:grid-cols-[1.2fr_1fr] md:gap-16">
         <Reveal className="space-y-5 text-lg leading-relaxed text-muted">
           <p>
-            I&rsquo;m a Data &amp; AI Engineer and Technology Lead at{' '}
+            I&rsquo;m a Data Scientist at{' '}
             <span className="text-fg">Munisa Resources</span>, a Zimbabwean mining and infrastructure group. I designed
             and built the group&rsquo;s in-house ERP and an online mineral-asset marketplace, and moved its operations
-            from paper and scattered spreadsheets onto one system with automated reporting and forecasting.
+            from paper and Word documents onto one system with automated reporting.
           </p>
           <p>
             I work across the full stack of data: capture, PostgreSQL design, Power BI dashboards, predictive models
