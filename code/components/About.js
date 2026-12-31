@@ -19,8 +19,7 @@ export default function About() {
             deliver the same for mining and healthcare clients.
           </p>
           <p>
-            I hold a BSc (Hons) in Artificial Intelligence and Machine Learning from the University of Zimbabwe and am
-            completing Andrew Ng&rsquo;s Machine Learning Specialization.
+            I hold a BSc (Hons) in Artificial Intelligence and Machine Learning from the University of Zimbabwe.
           </p>
         </Reveal>
 

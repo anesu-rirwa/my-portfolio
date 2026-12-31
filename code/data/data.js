@@ -1,6 +1,6 @@
 export const site = {
   name: 'Anesu Rirwa',
-  role: 'AI & Machine Learning Engineer',
+  role: 'Data Scientist',
   url: 'https://anesu.kordeldata.com',
   email: 'anesurirwa@outlook.com',
   location: 'Harare, Zimbabwe',
@@ -312,7 +312,6 @@ export const education = {
 
 export const certifications = [
   { name: 'Python for Data Science', issuer: 'IBM', status: '2025' },
-  { name: 'Machine Learning Specialization', issuer: 'DeepLearning.AI and Stanford Online (Andrew Ng)', status: 'In progress' },
 ];
 
 export const community = [
@@ -323,5 +322,5 @@ export const community = [
 export const languages = [
   { name: 'English', level: 'C1 (Duolingo 140)' },
   { name: 'Shona', level: 'Native' },
-  { name: 'German', level: 'A2, studying B1' },
+  { name: 'German', level: 'A1 certified, studying B1' },
 ];
